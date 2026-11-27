@@ -8,7 +8,7 @@ export const portfolio = {
   email: 'Kushagra.G27pgai@jioinstitute.edu.in',
   resume: null,
   bio: [
-    "I'm Kushagra, an AI intern at IntellAxis AI and a student in AI & Data Science at Jio Institute, class of 2027. My work spans AI products, image forensics, retrieval systems and data pipelines. I enjoy taking a problem from its first question to a working system, with results I can explain.",
+    "I'm Kushagra, an AI & Data Science intern at IntellAxis AI (Pune, hybrid) and a student in AI & Data Science at Jio Institute, class of 2027. My work spans AI products, image forensics, retrieval systems and data pipelines. I enjoy taking a problem from its first question to a working system, with results I can explain.",
     'I studied Computer Science and Engineering at SRMIST before working on the Citrix CVAD team at HCLTech from September 2024 to June 2025. Troubleshooting customer incidents shaped how I approach engineering. Since then, I have led the technology work for a winning Jio case competition and studied on exchange at NTU Singapore.',
     'I like building with people, whether that means research with a co-author or an EdTech platform with a team of five. Away from the keyboard, I enjoy cricket, films, chess and learning languages. My earlier work as a sports blogger taught me to research carefully and explain things plainly.',
   ],
@@ -33,9 +33,9 @@ export const portfolio = {
   experience: [
     {
       period: 'Oct 2026–Present',
-      title: 'Artificial Intelligence Intern',
-      organization: 'IntellAxis AI',
-      description: 'Working on applied AI, following a live project building the OpenVid AI video generation platform.',
+      title: 'AI & Data Science Intern',
+      organization: 'IntellAxis AI · Founder\'s Office',
+      description: 'Took the OpenVid AI live project forward as Prachaar Studio, an open-source AI ad studio that now produces finished video, image and audio ads, including a Hindi ad pipeline and an IndicF5 voice fine-tune. Also built a second project, an Inventory Intelligence System.',
       type: 'work',
     },
     {
@@ -53,10 +53,10 @@ export const portfolio = {
       type: 'education',
     },
     {
-      period: 'Aug 2026–Present',
-      title: 'OpenVid AI',
-      organization: 'IntellAxis AI',
-      description: 'Designed and built a prompt-to-video and document-to-video workflow from scratch, connecting narration, visuals and captions through to project handover.',
+      period: 'Aug–Sep 2026',
+      title: 'Live project · OpenVid AI',
+      organization: 'IntellAxis AI · Jio Institute',
+      description: 'Designed and built a prompt-to-video and document-to-video workflow from scratch with narration, avatar, lip sync and captions, using five earlier agent projects as its research stage. The work continued as Prachaar Studio during the internship.',
       type: 'project',
     },
     {
@@ -215,23 +215,27 @@ export const portfolio = {
     },
     {
       id: 'openvid',
-      title: 'OpenVid AI',
+      title: 'Prachaar Studio (formerly OpenVid AI)',
       category: 'Generative AI',
       year: '2026',
       period: 'Aug 2026–Present',
-      summary: 'Turning a prompt or document into a video with narration, visuals and captions.',
-      tags: ['Generative AI', 'Video Generation', 'Narration', 'AI Product'],
+      summary: 'An open-source AI ad studio that turns a brief into researched concepts and finished video, image and audio ads. It began as the OpenVid AI live project.',
+      tags: ['Generative AI', 'Video Generation', 'LangGraph', 'FastAPI', 'Next.js', 'AI Product'],
       github: null,
       url: null,
       featured: true,
       kind: 'video',
       details: [
-        'Designed and built an AI video creation workflow from scratch as a live project for IntellAxis AI.',
-        'Connected prompt and document input to generated narration, visuals and captions in one end-to-end experience.',
-        'Carried the work through project handover. Source code and a public demo are not currently linked.',
+        'Started as OpenVid AI, a live project for IntellAxis AI: a prompt-or-document intake, a scene planner that writes narration, and a render stage adding voice, avatar, lip sync and captions through FFmpeg.',
+        'Grew into Prachaar Studio during the internship (Next.js, FastAPI, LangGraph, Celery, PostgreSQL, Redis, Qdrant, SeaweedFS), using five earlier agent projects as its research stage. Real video, a Hindi ad pipeline and an IndicF5 voice fine-tune followed.',
+        'Rewrote a poster read-back check that was passing Hindi, Arabic, Thai and Chinese copy without reading it, found and fixed seven faults by using the product, and added about 60 automated tests.',
+        'Delivered three sample campaign sets on a laptop with a 4 GB GPU. Source code and a public demo are not currently linked.',
       ],
-      metrics: [],
-      collaboration: 'Live industry project · IntellAxis AI',
+      metrics: [
+        { value: '~60', label: 'automated tests' },
+        { value: '15.8 s', label: 'local picture' },
+      ],
+      collaboration: 'Live project and internship · IntellAxis AI',
     },
     {
       id: 'reposage',
